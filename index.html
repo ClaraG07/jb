@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Namorados ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            max-width: 400px;
+        }
+
+        h1 {
+            color: #e91e63;
+        }
+
+        button {
+            background: #e91e63;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        #mensagem {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #d81b60;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>❤️ Feliz Dia dos Namorados ❤️</h1>
+    <p>Clique no botão para uma surpresa!</p>
+
+    <button onclick="mostrarMensagem()">
+        Abrir Meu Coração
+    </button>
+
+    <div id="mensagem"></div>
+</div>
+
+<script>
+function mostrarMensagem() {
+    document.getElementById("mensagem").innerHTML =
+        "Você é o meu dj preferido gatinho ❤️🐁🥰";
+}
+</script>
+
+</body>
+</html>
